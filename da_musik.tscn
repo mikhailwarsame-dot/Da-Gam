@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmifn3f53xyqg"]
+
+[ext_resource type="AudioStream" uid="uid://blm5ja38vvae" path="res://Scenes/Da_Musik.mp3" id="1_2luy6"]
+[ext_resource type="AudioStream" uid="uid://djqwcajfw6656" path="res://Scenes/Untitled_12_Dec_2026_2041.mp3" id="2_fglcj"]
+
+[node name="Da Musik" type="Node3D"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_2luy6")
+autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_fglcj")
+volume_db = 24.0
+autoplay = true

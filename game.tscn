@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://bsxdmvt4xiaqy"]
+
+[ext_resource type="PackedScene" uid="uid://c14hdhc1el38v" path="res://Scenes/level.tscn" id="1_ebmjs"]
+[ext_resource type="PackedScene" uid="uid://qycviv6kytge" path="res://Scenes/player.tscn" id="2_qxrlw"]
+[ext_resource type="PackedScene" uid="uid://dmifn3f53xyqg" path="res://da_musik.tscn" id="3_wrm1d"]
+
+[node name="Game" type="Node3D"]
+
+[node name="Level" parent="." instance=ExtResource("1_ebmjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+
+[node name="Player" parent="." instance=ExtResource("2_qxrlw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52131546, 1.2348633, 2.0168395)
+
+[node name="Da Musik" parent="." instance=ExtResource("3_wrm1d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 2)

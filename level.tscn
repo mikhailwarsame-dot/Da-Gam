@@ -1,0 +1,271 @@
+[gd_scene load_steps=11 format=3 uid="uid://c14hdhc1el38v"]
+
+[ext_resource type="Texture2D" uid="uid://ct0fbhbg1dks7" path="res://Scenes/pixil-frame-0(15).png" id="1_tumq0"]
+[ext_resource type="Texture2D" uid="uid://ck1f3txmo4xny" path="res://Scenes/pixil-frame-0(16).png" id="2_k5f4k"]
+[ext_resource type="Texture2D" uid="uid://5rdh4cq5eqk1" path="res://Scenes/pixilart-sprite(17).png" id="3_6phgx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_51e2h"]
+size = Vector3(10.249084, 1, 15.607662)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tumq0"]
+size = Vector3(1, 1, 15.510376)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k5f4k"]
+size = Vector3(134.39856, 1, 98.489685)
+
+[sub_resource type="Environment" id="Environment_k5f4k"]
+background_mode = 1
+background_color = Color(1, 1, 0.5568628, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.9955804, 0.99558026, 0.99558026, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6phgx"]
+atlas = ExtResource("3_6phgx")
+region = Rect2(0, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81xng"]
+atlas = ExtResource("3_6phgx")
+region = Rect2(1000, 0, 1000, 1000)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0f350"]
+animations = [{
+"frames": [{
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_6phgx")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_81xng")
+}],
+"loop": true,
+"name": &"pre_push",
+"speed": 5.0
+}]
+
+[node name="Level" type="Node3D"]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9613342, 0, -4.5023155)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.858992, 2.4051065, -14.647246)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.501403, 0, -14.387072)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D17" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.565207, -1.9997094, -11.358404)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D19" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.837629, 14.105123, -2.5561419)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D22" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(-0.027450804, 0, -0.99948883, 0, 1, 0, 0.85823244, 0, -0.031968933, 26.130234, 14.105123, -4.6790724)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D23" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(-0.027450804, 0, -0.99948883, 0, 1, 0, 0.85823244, 0, -0.031968933, 41.226055, 14.105123, -4.6790724)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D24" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(-0.027450804, 0, -0.99948883, 0, 1, 0, 0.85823244, 0, -0.031968933, 56.709553, 14.105123, -4.6790724)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D25" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(-0.00015570814, 0.9999839, -0.005669362, 0.027450362, 0.0056722616, 0.99947274, 0.85823244, 0, -0.031968933, 75.60625, 20.14906, -4.6790724)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D26" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(0.8443689, 0.17883366, -0.032467447, 0.027450362, 0.005672261, 0.99947274, 0.15363654, -0.98386294, -0.00013924972, 72.625336, 20.14906, -10.404762)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D27" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(0.82900995, -0.25889918, -0.029411087, 0.027450368, 0.0056722607, 0.99947274, -0.22204888, -0.9658878, 0.0137529215, 72.625336, 20.14906, 1.9795351)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D28" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(0.85839957, 0.019711118, -0.015644012, -0.01681867, 0.9997757, 0.008057255, 0.013566411, -0.007748302, 0.9998453, 69.85946, 12.412153, -4.970546)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(-0.010070436, 0.9999493, 0, -0.9999493, -0.010070436, 0, 0, 0, 1, -34.280922, 4.8884296, -14.387072)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.434845, 3.4231586, -14.387072)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.402599, 13.119211, -3.6118298)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D18" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.400922, 13.119211, -3.6118298)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.434845, 11.394607, -14.387072)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, -0.01986055, 0.9998028, 0, -0.9998028, -0.01986055, -1.9613342, 5.3494844, 4.2064457)
+shape = SubResource("BoxShape3D_51e2h")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.32922, 0.99566615, -14.410088)
+shape = SubResource("BoxShape3D_tumq0")
+
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.701555, 0.8002938, -14.410088)
+shape = SubResource("BoxShape3D_tumq0")
+
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.701555, 1.7207557, -14.410088)
+shape = SubResource("BoxShape3D_tumq0")
+
+[node name="CollisionShape3D16" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.701555, 2.540698, -14.410088)
+shape = SubResource("BoxShape3D_tumq0")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.796352, 3.4161, -14.410088)
+shape = SubResource("BoxShape3D_tumq0")
+
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.137405, 3.4161, -14.410088)
+shape = SubResource("BoxShape3D_tumq0")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("BoxShape3D_k5f4k")
+
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1016197, -17.01231, -14.437769)
+shape = SubResource("BoxShape3D_k5f4k")
+
+[node name="CollisionShape3D20" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1016197, 26.871193, -14.437769)
+shape = SubResource("BoxShape3D_k5f4k")
+
+[node name="Sprite3D" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, -2.0388825, 0, -4.794009)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D17" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-10.10968, 0.2359338, -7.254317e-05, 0.14928794, 15.977437, -0.0013072334, 0.0005529174, -0.021474583, -0.9734576, -2.221565, 5.452221, 3.4978619)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D3" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, -15.599013, 0, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D7" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, -22.324657, 3.7320333, -13.915046)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D13" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, -23.476635, 12.029577, -14.4432)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D16" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, -2.125792, 13.104069, -3.393104)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D18" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, 7.726608, 13.104069, -3.393104)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D19" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, 13.8452, 13.104069, -3.0729582)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D22" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(0.23220725, -15.974922, 0.0025823803, -0.00035749446, 0.042388916, 0.973455, -10.108114, -0.36698443, 2.4895586e-05, 26.63747, 13.104069, -5.141264)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D23" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(0.23220725, -15.974922, 0.0025823803, -0.00035749446, 0.042388916, 0.973455, -10.108114, -0.36698443, 2.4895586e-05, 42.418945, 13.104069, -5.141264)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D24" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(0.23220725, -15.974922, 0.0025823803, -0.00035749446, 0.042388916, 0.973455, -10.108114, -0.36698443, 2.4895586e-05, 58.225418, 13.104069, -5.141264)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D29" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.096335, 0.8538284, -0.00010361141, -0.0003574945, 0.042388912, 0.9734549, 0.5402572, -15.956308, 0.0025804208, 70.906006, 13.104069, -5.141264)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D28" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(0.23220725, -15.974922, 0.0025823803, -0.00035749446, 0.042388916, 0.973455, -10.108114, -0.36698443, 2.4895586e-05, 58.225418, 13.104069, -5.141264)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D25" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-1.001537, -0.7386439, -0.9676249, -0.23199223, 15.959392, -0.042987704, 10.058378, 0.29454932, -0.09734023, 76.462746, 20.20865, -5.141264)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D26" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-9.849696, -0.5155021, -0.21753515, -0.23199227, 15.9593935, -0.042987708, 2.2710233, -0.6054847, -0.9478668, 72.56963, 20.20865, 1.6644697)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D27" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-9.936103, -0.23039345, 0.17961936, -0.23199227, 15.959392, -0.042987704, -1.8568594, -0.7610998, -0.95577705, 72.56963, 20.20865, -10.460492)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D8" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(10.105943, 0.494389, -4.5491674e-05, -0.0003574945, 0.04238892, 0.9734551, 0.3128224, -15.971489, 0.0025821, -29.130093, 1.9338269, -13.915046)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D11" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-0.13510968, 0.035792924, 0.9733692, -10.109796, -0.06605816, -0.012999152, 0.04149115, -15.979019, 0.0022340089, -34.698418, 5.100119, -13.915046)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D4" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(1.9285598, 0.48200595, -4.5493394e-05, -6.822218e-05, 0.041327197, 0.97349185, 0.059697222, -15.571448, 0.0025821975, -15.9322195, 1.2276218, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D10" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(1.9285597, 0.4820059, -4.5493383e-05, 0.0016215623, -0.39944637, 0.97317487, 0.059675235, -15.566379, -0.02497397, -33.76165, 4.055728, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D12" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(0.687765, 0.02133792, -0.0007845855, 0.0005780071, -0.39909393, 0.97367936, 0.00092827895, -15.560084, -0.024974637, -34.237312, 10.232874, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D6" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-0.016996378, 0.033049237, 0.96619344, -1.0481212, -0.4757832, -0.015588478, 0.032448124, -15.35113, 0.0025631723, -17.22184, 3.2965362, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D9" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-0.016996378, 0.033049237, 0.96619344, -1.0481212, -0.4757832, -0.015588478, 0.032448124, -15.35113, 0.0025631723, -32.863518, 3.4807775, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D14" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-0.016996378, 0.033049237, 0.96619344, -1.0486102, -0.07725912, -0.015649742, 0.005238319, -15.358309, 0.0021577864, -28.865314, 11.429884, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D15" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(-0.016996378, 0.033049237, 0.96619344, -1.0486102, -0.07725912, -0.015649742, 0.005238319, -15.358309, 0.0021577864, -7.5888867, 12.954621, -3.6908817)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D5" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(0.018377094, 0.045935243, 0.9734467, -1.9293278, 0.13120237, 0.009247477, -0.016194962, -15.578339, 0.0029481773, -15.382754, 0.07868695, -13.930424)
+texture = ExtResource("1_tumq0")
+
+[node name="Sprite3D2" type="Sprite3D" parent="StaticBody3D"]
+transform = Transform3D(129.55951, 0, 0, 0, -0.77187383, -0.9553577, 0, 127.08128, -0.0058027073, 2.63105, 27.43025, -18.318356)
+texture = ExtResource("2_k5f4k")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="StaticBody3D"]
+environment = SubResource("Environment_k5f4k")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="StaticBody3D"]
+transform = Transform3D(0.030364094, 0, 0.9995389, 0, 1, 0, -0.9995389, 0, 0.030364094, 57.64916, 30.357548, -8.55152)
+sprite_frames = SubResource("SpriteFrames_0f350")
+animation = &"pre_push"
+autoplay = "pre_push"
+frame_progress = 0.29248613

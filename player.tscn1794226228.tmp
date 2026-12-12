@@ -1,0 +1,69 @@
+[gd_scene load_steps=7 format=3 uid="uid://qycviv6kytge"]
+
+[ext_resource type="Script" uid="uid://cbqicgdejc2ph" path="res://Scenes/character_body_3d.gd" id="1_v0iea"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v0iea"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_v0iea"]
+
+[sub_resource type="Animation" id="Animation_cvnsp"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D/Hand/MeshInstance3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.00012511015, -0.0058526993, 0.10221863)]
+}
+
+[sub_resource type="Animation" id="Animation_v0iea"]
+resource_name = "Shoot"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D/Hand/MeshInstance3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.099999994),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.00012513995, -0.0058526993, 0.10221863), Vector3(0, -0.006, 0.2), Vector3(0, -0.006, 0.1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6t5aa"]
+_data = {
+&"RESET": SubResource("Animation_cvnsp"),
+&"Shoot": SubResource("Animation_v0iea")
+}
+
+[node name="Player" type="Node3D"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="."]
+script = ExtResource("1_v0iea")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26513672, 0)
+shape = SubResource("CapsuleShape3D_v0iea")
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D"]
+transform = Transform3D(0.9999993, 6.983809e-05, -0.0012197326, -1.0000605e-11, 0.99836487, 0.057163257, 0.0012217304, -0.057163212, 0.9983641, -0.019927204, 0.7704893, -0.097571254)
+fov = 73.564964
+
+[node name="Hand" type="Node3D" parent="CharacterBody3D/Camera3D"]
+transform = Transform3D(1.0000005, 0, 0, -7.275958e-12, 1, -1.4901161e-08, -2.3283064e-10, 0, 1, 0.42858943, -0.23435014, -0.5762989)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D/Camera3D/Hand"]
+transform = Transform3D(-0.09649502, 7.778966e-06, 1.4363322e-06, 6.7712576e-06, 0.11030508, -0.040825993, 5.863403e-07, 0.0063620848, 0.70783645, 0.00012511015, -0.0058526993, 0.10221863)
+mesh = SubResource("BoxMesh_v0iea")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CharacterBody3D"]
+libraries = {
+&"": SubResource("AnimationLibrary_6t5aa")
+}

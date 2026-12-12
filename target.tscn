@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://fruavr8ol7dh"]
+
+[ext_resource type="Script" uid="uid://qnok0pad3hdi" path="res://Scenes/animatable_body_3d.gd" id="1_vq1qf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7f73g"]
+size = Vector3(0.14208984, 1, 1)
+
+[node name="Target" type="Node3D"]
+
+[node name="AnimatableBody3D" type="AnimatableBody3D" parent="."]
+script = ExtResource("1_vq1qf")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="AnimatableBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.43514723, 0, 0)
+size = Vector3(0.12970556, 1, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AnimatableBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42895508, 0, 0)
+shape = SubResource("BoxShape3D_7f73g")
